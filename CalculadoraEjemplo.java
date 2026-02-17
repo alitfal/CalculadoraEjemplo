@@ -57,6 +57,7 @@ public class CalculadoraEjemplo {
 
     public static void main(String[] args) {
         CalculadoraEjemplo calc = new CalculadoraEjemplo();
+        System.out.println("Segunda versión para control de versiones");
         System.out.println("Suma: " + calc.sumar(10, 5));
         System.out.println("Resta: " + calc.restar(10, 5));
         System.out.println("Multiplicacion: " + calc.multiplicar(10, 5));
